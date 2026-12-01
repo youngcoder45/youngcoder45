@@ -169,6 +169,7 @@ me = Aditya()
 
 | Project | Stack | ⭐ Stars |
 |---|---|---:|
+| [Whatsie](https://github.com/keshavbhatt/whatsie) | C++, JS| 3500+* |
 | [Mensinator](https://github.com/EmmaTellblom/Mensinator) | Kotlin | 143* |
 | [New-Niri-minimal-dots](https://github.com/youngcoder45/New-Niri-minimal-dots) | CSS, Niri, Wayland | 65 |
 | [My-KDE-Dotfiles](https://github.com/youngcoder45/My-KDE-Dotfiles) | Lua, KDE Plasma | 30 |
