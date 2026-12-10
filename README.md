@@ -14,6 +14,10 @@
   <img src="https://img.shields.io/badge/AI%2FML%20Engineer-007ACC?style=for-the-badge&logo=googlescholar&logoColor=white" alt="AI-ML Engineer" />
 </p>
 
+<div align="center">
+[![youngcoder45's GitHub stats](https://gitshine.com/card/youngcoder45)](https://gitshine.com/stats/youngcoder45)
+</div>
+
 <h2 align="center">About Me</h2>
 <p align="center">
   I'm <b>Aditya Verma</b>, a Electronics Engineering Student and a Passionate Programmer, I am interested in
