@@ -15,7 +15,6 @@
 </p>
 
 <!-- <div align="center"> -->
-[![youngcoder45's GitHub stats](https://gitshine.com/card/youngcoder45)](https://gitshine.com/stats/youngcoder45)
 <!-- </div> -->
 
 <h2 align="center">About Me</h2>
@@ -25,6 +24,7 @@
   I just enjoy programming.
 </p>
 
+[![youngcoder45's GitHub stats](https://gitshine.com/card/youngcoder45)](https://gitshine.com/stats/youngcoder45)
 ---
 
 ```python
