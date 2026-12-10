@@ -153,7 +153,7 @@ me = Aditya()
 
 ---
 
-<h2 align="center">Daily.dev</h2>
+<!-- <h2 align="center">Daily.dev</h2>
 
 <p align="center">
   <a href="https://app.daily.dev/youngcoder45">
@@ -163,9 +163,7 @@ me = Aditya()
       alt="Aditya's Dev Card"
     />
   </a>
-</p>
-
----
+</p> -->
 
 <h2 align="center">Top Projects</h2>
 
