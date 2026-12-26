@@ -164,6 +164,22 @@ me = Aditya()
     />
   </a>
 </p> -->
+<h2 align="center">Open Source Contributions</h2>
+
+<div align="center">
+
+| Project | My Merged PRs | ⭐ Stars |
+|---|---|---:|
+| [Whatsie](https://github.com/keshavbhatt/whatsie) | [#408](https://github.com/keshavbhatt/whatsie/pull/408): Normalize TZ and add timezone override | 3495 |
+| [Luciole](https://github.com/noctalia-dev/luciole) | [#476](https://github.com/noctalia-dev/luciole/pull/476): Recheck symlink targets on drive changes | 2216 |
+| [Plasma-Panel-Colorizer](https://github.com/luisbocanegra/plasma-panel-colorizer) | [#643](https://github.com/luisbocanegra/plasma-panel-colorizer/pull/643): Avoid unnecessary config writes | 1322 |
+| [Mensinator](https://github.com/EmmaTellblom/Mensinator) | [#291](https://github.com/EmmaTellblom/Mensinator/pull/291): Contributing guide, docs and privacy policy | 155 |
+| [Kandil](https://github.com/Vialeth/kandil) | [#1](https://github.com/Vialeth/kandil/pull/1): Fix data handling, shortcuts and favicon retries | 16 |
+| [Ghost](https://github.com/PhantomKnight287/ghost) | [#296](https://github.com/PhantomKnight287/ghost/pull/296): Editable, synced task list checkboxes | 11 |
+<!-- | [SVC Intercom](https://github.com/Spelis/svc_intercom) | [#1](https://github.com/Spelis/svc_intercom/pull/1): Dual-mode speaker system | 4 |
+| [Flatman](https://github.com/red-mutt/flatman) | [#3](https://github.com/red-mutt/flatman/pull/3): Add TUI main menu | 3 | -->
+
+</div>
 
 <h2 align="center">Top Projects</h2>
 
@@ -171,9 +187,6 @@ me = Aditya()
 
 | Project | Stack | ⭐ Stars |
 |---|---|---:|
-| [Whatsie](https://github.com/keshavbhatt/whatsie) | C++, JS| 3500+* |
-| [Plasma-Panel-Colorizer](https://github.com/luisbocanegra/plasma-panel-colorizer) | QML, Python| 1300+* |
-| [Mensinator](https://github.com/EmmaTellblom/Mensinator) | Kotlin | 155* |
 | [New-Niri-minimal-dots](https://github.com/youngcoder45/New-Niri-minimal-dots) | CSS, Niri, Wayland | 65 |
 | [My-KDE-Dotfiles](https://github.com/youngcoder45/My-KDE-Dotfiles) | Lua, KDE Plasma | 30 |
 | [EclipseLinux](https://github.com/TheCodeVerseHub/EclipseLinux) | Lua, Linux, Void | 19 |
