@@ -180,28 +180,31 @@ me = Aditya()
 | [Flatman](https://github.com/red-mutt/flatman) | [#3](https://github.com/red-mutt/flatman/pull/3): Add TUI main menu | 3 | -->
 
 </div>
-
 <h2 align="center">Top Projects</h2>
 
 <div align="center">
 
 | Project | Stack | ⭐ Stars |
 |---|---|---:|
-| [New-Niri-minimal-dots](https://github.com/youngcoder45/New-Niri-minimal-dots) | CSS, Niri, Wayland | 65 |
-| [My-KDE-Dotfiles](https://github.com/youngcoder45/My-KDE-Dotfiles) | Lua, KDE Plasma | 30 |
-| [EclipseLinux](https://github.com/TheCodeVerseHub/EclipseLinux) | Lua, Linux, Void | 19 |
-| [Niri-Utils](https://github.com/youngcoder45/niri-utils) | Rust, Niri, Wayland | 17 |
-| [Eigen-Bot](https://github.com/TheCodeVerseHub/Eigen-Bot) | Sqlite, Discord.py | 14 |
+| [New-Niri-minimal-dots](https://github.com/youngcoder45/New-Niri-minimal-dots) | Lua, Niri, Wayland | 76 |
+| [My-KDE-Dotfiles](https://github.com/youngcoder45/My-KDE-Dotfiles) | Lua, KDE Plasma | 37 |
+| [EclipseLinux](https://github.com/TheCodeVerseHub/EclipseLinux) | Lua, Linux, Void | 21 |
+| [niri-utils](https://github.com/youngcoder45/niri-utils) | Rust, Niri, Wayland | 19 |
+| [Student-Performance-Predictor](https://github.com/youngcoder45/Student-Performance-Predictor) | Python, Scikit-Learn, Streamlit | 18 |
+| [My-Linux-Wallpapers](https://github.com/youngcoder45/My-Linux-Wallpapers) | Linux, Wallpapers | 15 |
+| [Eigen-Bot](https://github.com/TheCodeVerseHub/Eigen-Bot) | Python, Discord.py, SQLite | 15 |
+| [Nusty](https://github.com/youngcoder45/Nusty) | Rust, egui | 14 |
 | [CodeVerseLinuxDistro](https://github.com/TheCodeVerseHub/CodeVerseLinuxDistro) | CSS, Linux | 12 |
-| [Student-Performance-Predictor](https://github.com/youngcoder45/Student-Performance-Predictor) | NumPy, Scikit-Learn | 13 |
-| [Fuzz-Wall](https://github.com/youngcoder45/fuzz-wall) | POSIX, Shell | 8 |
-| [Schrodinger](https://github.com/TheCodeVerseHub/Schrodinger) | Discord.py, Sqlite | 8 |
-| [OpenCV-Math-Solver](https://github.com/youngcoder45/OpenCV-Math-Solver) | Python, OpenCV, MediaPipe | 5 |
-| [Discord-Server-Exporter-Bot](https://github.com/youngcoder45/Discord-Server-Exporter-Bot) | Python, Discord.py | 4 |
-| [Miku](https://github.com/TheCodeVerseHub/Miku) | PostgresSQL, Discord.py, FastAPI | 4 |
-| [Inuitoko](https://github.com/youngcoder45/inuitoko) | Sqlite, Discord.py | 4 |
-
-\* Contributed, not owned.
+| [fuzz-wall](https://github.com/youngcoder45/fuzz-wall) | POSIX Shell, Fuzzel | 11 |
+| [Schrodinger](https://github.com/TheCodeVerseHub/Schrodinger) | Python, Discord.py, SQLite | 11 |
+| [Codeversehub-Website](https://github.com/TheCodeVerseHub/Codeversehub-Website) | TypeScript | 11 |
+| [Miku](https://github.com/TheCodeVerseHub/Miku) | Discord.py, FastAPI, PostgreSQL | 8 |
+| [Discord-bot-in-Python](https://github.com/youngcoder45/Discord-bot-in-Python) | Python, Discord.py | 7 |
+| [OpenCV-Math-Solver](https://github.com/youngcoder45/OpenCV-Math-Solver) | Python, OpenCV, MediaPipe | 7 |
+| [Personal-Portfolio](https://github.com/youngcoder45/Personal-Portfolio) | Astro | 7 |
+| [Inuitoko](https://github.com/youngcoder45/Inuitoko) | Python, Discord.py, SQLite | 6 |
+| [Codeverse-compositor](https://github.com/TheCodeVerseHub/Codeverse-compositor) | Rust | 6 |
+| [Eigen-bot-In-Python](https://github.com/youngcoder45/Eigen-bot-In-Python) | Python (archived) | 5 |
 
 </div>
 
