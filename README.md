@@ -191,7 +191,6 @@ me = Aditya()
 | [EclipseLinux](https://github.com/TheCodeVerseHub/EclipseLinux) | Lua, Linux, Void | 21 |
 | [niri-utils](https://github.com/youngcoder45/niri-utils) | Rust, Niri, Wayland | 19 |
 | [Student-Performance-Predictor](https://github.com/youngcoder45/Student-Performance-Predictor) | Python, Scikit-Learn, Streamlit | 18 |
-<!-- | [My-Linux-Wallpapers](https://github.com/youngcoder45/My-Linux-Wallpapers) | Linux, Wallpapers | 15 | -->
 | [Eigen-Bot](https://github.com/TheCodeVerseHub/Eigen-Bot) | Python, Discord.py, SQLite | 15 |
 | [Nusty](https://github.com/youngcoder45/Nusty) | Rust, egui | 14 |
 | [CodeVerseLinuxDistro](https://github.com/TheCodeVerseHub/CodeVerseLinuxDistro) | CSS, Linux | 12 |
