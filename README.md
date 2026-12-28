@@ -191,7 +191,7 @@ me = Aditya()
 | [EclipseLinux](https://github.com/TheCodeVerseHub/EclipseLinux) | Lua, Linux, Void | 21 |
 | [niri-utils](https://github.com/youngcoder45/niri-utils) | Rust, Niri, Wayland | 19 |
 | [Student-Performance-Predictor](https://github.com/youngcoder45/Student-Performance-Predictor) | Python, Scikit-Learn, Streamlit | 18 |
-| [My-Linux-Wallpapers](https://github.com/youngcoder45/My-Linux-Wallpapers) | Linux, Wallpapers | 15 |
+<!-- | [My-Linux-Wallpapers](https://github.com/youngcoder45/My-Linux-Wallpapers) | Linux, Wallpapers | 15 | -->
 | [Eigen-Bot](https://github.com/TheCodeVerseHub/Eigen-Bot) | Python, Discord.py, SQLite | 15 |
 | [Nusty](https://github.com/youngcoder45/Nusty) | Rust, egui | 14 |
 | [CodeVerseLinuxDistro](https://github.com/TheCodeVerseHub/CodeVerseLinuxDistro) | CSS, Linux | 12 |
@@ -204,7 +204,7 @@ me = Aditya()
 | [Personal-Portfolio](https://github.com/youngcoder45/Personal-Portfolio) | Astro | 7 |
 | [Inuitoko](https://github.com/youngcoder45/Inuitoko) | Python, Discord.py, SQLite | 6 |
 | [Codeverse-compositor](https://github.com/TheCodeVerseHub/Codeverse-compositor) | Rust | 6 |
-| [Eigen-bot-In-Python](https://github.com/youngcoder45/Eigen-bot-In-Python) | Python (archived) | 5 |
+<!-- | [Eigen-bot-In-Python](https://github.com/youngcoder45/Eigen-bot-In-Python) | Python (archived) | 5 | -->
 
 </div>
 
