@@ -170,9 +170,9 @@ me = Aditya()
 
 | Project | My Merged PRs | ⭐ Stars |
 |---|---|---:|
-| [Whatsie](https://github.com/keshavbhatt/whatsie) | [#408](https://github.com/keshavbhatt/whatsie/pull/408): Normalize TZ and add timezone override | 3495 |
-| [Luciole](https://github.com/noctalia-dev/luciole) | [#476](https://github.com/noctalia-dev/luciole/pull/476): Recheck symlink targets on drive changes | 2216 |
-| [Plasma-Panel-Colorizer](https://github.com/luisbocanegra/plasma-panel-colorizer) | [#643](https://github.com/luisbocanegra/plasma-panel-colorizer/pull/643): Avoid unnecessary config writes | 1322 |
+| [Whatsie](https://github.com/keshavbhatt/whatsie) | [#408](https://github.com/keshavbhatt/whatsie/pull/408): Normalize TZ and add timezone override | 3,495 |
+| [Luciole](https://github.com/noctalia-dev/luciole) | [#476](https://github.com/noctalia-dev/luciole/pull/476): Recheck symlink targets on drive changes | 2,211 |
+| [Plasma-Panel-Colorizer](https://github.com/luisbocanegra/plasma-panel-colorizer) | [#643](https://github.com/luisbocanegra/plasma-panel-colorizer/pull/643): Avoid unnecessary config writes | 1,312 |
 | [Mensinator](https://github.com/EmmaTellblom/Mensinator) | [#291](https://github.com/EmmaTellblom/Mensinator/pull/291): Contributing guide, docs and privacy policy | 155 |
 | [Kandil](https://github.com/Vialeth/kandil) | [#1](https://github.com/Vialeth/kandil/pull/1): Fix data handling, shortcuts and favicon retries | 16 |
 | [Ghost](https://github.com/PhantomKnight287/ghost) | [#296](https://github.com/PhantomKnight287/ghost/pull/296): Editable, synced task list checkboxes | 11 |
@@ -186,27 +186,26 @@ me = Aditya()
 
 | Project | Stack | ⭐ Stars |
 |---|---|---:|
-| [New-Niri-minimal-dots](https://github.com/youngcoder45/New-Niri-minimal-dots) | Lua, Niri, Wayland | 76 |
-| [My-KDE-Dotfiles](https://github.com/youngcoder45/My-KDE-Dotfiles) | Lua, KDE Plasma | 37 |
-| [EclipseLinux](https://github.com/TheCodeVerseHub/EclipseLinux) | Lua, Linux, Void | 21 |
-| [niri-utils](https://github.com/youngcoder45/niri-utils) | Rust, Niri, Wayland | 19 |
-| [Student-Performance-Predictor](https://github.com/youngcoder45/Student-Performance-Predictor) | Python, Scikit-Learn, Streamlit | 18 |
-| [Eigen-Bot](https://github.com/TheCodeVerseHub/Eigen-Bot) | Python, Discord.py, SQLite | 15 |
+| [New-Niri-minimal-dots](https://github.com/youngcoder45/New-Niri-minimal-dots) | Lua, Niri, Wayland | 74 |
+| [My-KDE-Dotfiles](https://github.com/youngcoder45/My-KDE-Dotfiles) | Lua, KDE Plasma | 35 |
+| [EclipseLinux](https://github.com/TheCodeVerseHub/EclipseLinux) | Lua, Linux, Void | 19 |
+| [niri-utils](https://github.com/youngcoder45/niri-utils) | Rust, Niri, Wayland | 18 |
+| [Student-Performance-Predictor](https://github.com/youngcoder45/Student-Performance-Predictor) | Python, Scikit-Learn, Streamlit | 17 |
+| [Eigen-Bot](https://github.com/TheCodeVerseHub/Eigen-Bot) | Python, Discord.py, SQLite | 14 |
 | [Nusty](https://github.com/youngcoder45/Nusty) | Rust, egui | 14 |
-| [CodeVerseLinuxDistro](https://github.com/TheCodeVerseHub/CodeVerseLinuxDistro) | CSS, Linux | 12 |
-| [fuzz-wall](https://github.com/youngcoder45/fuzz-wall) | POSIX Shell, Fuzzel | 11 |
-| [Schrodinger](https://github.com/TheCodeVerseHub/Schrodinger) | Python, Discord.py, SQLite | 11 |
+| [CodeVerseLinuxDistro](https://github.com/TheCodeVerseHub/CodeVerseLinuxDistro) | CSS, Linux | 12|
 | [Codeversehub-Website](https://github.com/TheCodeVerseHub/Codeversehub-Website) | TypeScript | 11 |
-| [Miku](https://github.com/TheCodeVerseHub/Miku) | Discord.py, FastAPI, PostgreSQL | 8 |
-| [Discord-bot-in-Python](https://github.com/youngcoder45/Discord-bot-in-Python) | Python, Discord.py | 7 |
+| [fuzz-wall](https://github.com/youngcoder45/fuzz-wall) | POSIX Shell, Fuzzel | 10 |
+| [Schrodinger](https://github.com/TheCodeVerseHub/Schrodinger) | Python, Discord.py, SQLite | 9 |
+| [Miku](https://github.com/TheCodeVerseHub/Miku) | Discord.py, FastAPI, PostgreSQL | 7 |
 | [OpenCV-Math-Solver](https://github.com/youngcoder45/OpenCV-Math-Solver) | Python, OpenCV, MediaPipe | 7 |
-| [Personal-Portfolio](https://github.com/youngcoder45/Personal-Portfolio) | Astro | 7 |
-| [Inuitoko](https://github.com/youngcoder45/Inuitoko) | Python, Discord.py, SQLite | 6 |
+| [Discord-bot-in-Python](https://github.com/youngcoder45/Discord-bot-in-Python) | Python, Discord.py | 6 |
+| [Personal-Portfolio](https://github.com/youngcoder45/Personal-Portfolio) | Astro | 6 |
 | [Codeverse-compositor](https://github.com/TheCodeVerseHub/Codeverse-compositor) | Rust | 6 |
+| [Inuitoko](https://github.com/youngcoder45/Inuitoko) | Python, Discord.py, SQLite | 5 |
 <!-- | [Eigen-bot-In-Python](https://github.com/youngcoder45/Eigen-bot-In-Python) | Python (archived) | 5 | -->
 
 </div>
-
 ---
 <div align="center">
 
