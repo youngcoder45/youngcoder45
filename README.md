@@ -194,13 +194,13 @@ me = Aditya()
 | [Eigen-Bot](https://github.com/TheCodeVerseHub/Eigen-Bot) | Python, Discord.py, SQLite | 14 |
 | [Nusty](https://github.com/youngcoder45/Nusty) | Rust, egui | 14 |
 | [CodeVerseLinuxDistro](https://github.com/TheCodeVerseHub/CodeVerseLinuxDistro) | CSS, Linux | 12|
+| [Personal-Portfolio](https://github.com/youngcoder45/Personal-Portfolio) | Astro | 11 |
 | [Codeversehub-Website](https://github.com/TheCodeVerseHub/Codeversehub-Website) | TypeScript | 11 |
 | [fuzz-wall](https://github.com/youngcoder45/fuzz-wall) | POSIX Shell, Fuzzel | 10 |
 | [Schrodinger](https://github.com/TheCodeVerseHub/Schrodinger) | Python, Discord.py, SQLite | 9 |
 | [Miku](https://github.com/TheCodeVerseHub/Miku) | Discord.py, FastAPI, PostgreSQL | 7 |
 | [OpenCV-Math-Solver](https://github.com/youngcoder45/OpenCV-Math-Solver) | Python, OpenCV, MediaPipe | 7 |
 | [Discord-bot-in-Python](https://github.com/youngcoder45/Discord-bot-in-Python) | Python, Discord.py | 6 |
-| [Personal-Portfolio](https://github.com/youngcoder45/Personal-Portfolio) | Astro | 6 |
 | [Codeverse-compositor](https://github.com/TheCodeVerseHub/Codeverse-compositor) | Rust | 6 |
 | [Inuitoko](https://github.com/youngcoder45/Inuitoko) | Python, Discord.py, SQLite | 5 |
 <!-- | [Eigen-bot-In-Python](https://github.com/youngcoder45/Eigen-bot-In-Python) | Python (archived) | 5 | -->
