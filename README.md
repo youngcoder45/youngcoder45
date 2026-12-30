@@ -176,6 +176,7 @@ me = Aditya()
 | [Mensinator](https://github.com/EmmaTellblom/Mensinator) | [#291](https://github.com/EmmaTellblom/Mensinator/pull/291): Contributing guide, docs and privacy policy | 155 |
 | [Kandil](https://github.com/Vialeth/kandil) | [#1](https://github.com/Vialeth/kandil/pull/1): Fix data handling, shortcuts and favicon retries | 16 |
 | [Ghost](https://github.com/PhantomKnight287/ghost) | [#296](https://github.com/PhantomKnight287/ghost/pull/296): Editable, synced task list checkboxes | 11 |
+| [KillSwitch](https://github.com/dom96/KillSwitch) | [#3](https://github.com/dom96/KillSwitch/pull/3): Make CLI test fixtures independent of working directory | 197 |
 <!-- | [SVC Intercom](https://github.com/Spelis/svc_intercom) | [#1](https://github.com/Spelis/svc_intercom/pull/1): Dual-mode speaker system | 4 |
 | [Flatman](https://github.com/red-mutt/flatman) | [#3](https://github.com/red-mutt/flatman/pull/3): Add TUI main menu | 3 | -->
 
