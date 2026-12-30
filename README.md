@@ -173,10 +173,11 @@ me = Aditya()
 | [Whatsie](https://github.com/keshavbhatt/whatsie) | [#408](https://github.com/keshavbhatt/whatsie/pull/408): Normalize TZ and add timezone override | 3,495 |
 | [Luciole](https://github.com/noctalia-dev/luciole) | [#476](https://github.com/noctalia-dev/luciole/pull/476): Recheck symlink targets on drive changes | 2,211 |
 | [Plasma-Panel-Colorizer](https://github.com/luisbocanegra/plasma-panel-colorizer) | [#643](https://github.com/luisbocanegra/plasma-panel-colorizer/pull/643): Avoid unnecessary config writes | 1,312 |
+| [KillSwitch](https://github.com/dom96/KillSwitch) | [#3](https://github.com/dom96/KillSwitch/pull/3): Make CLI test fixtures independent of working directory | 197 |
 | [Mensinator](https://github.com/EmmaTellblom/Mensinator) | [#291](https://github.com/EmmaTellblom/Mensinator/pull/291): Contributing guide, docs and privacy policy | 155 |
 | [Kandil](https://github.com/Vialeth/kandil) | [#1](https://github.com/Vialeth/kandil/pull/1): Fix data handling, shortcuts and favicon retries | 16 |
 | [Ghost](https://github.com/PhantomKnight287/ghost) | [#296](https://github.com/PhantomKnight287/ghost/pull/296): Editable, synced task list checkboxes | 11 |
-| [KillSwitch](https://github.com/dom96/KillSwitch) | [#3](https://github.com/dom96/KillSwitch/pull/3): Make CLI test fixtures independent of working directory | 197 |
+
 <!-- | [SVC Intercom](https://github.com/Spelis/svc_intercom) | [#1](https://github.com/Spelis/svc_intercom/pull/1): Dual-mode speaker system | 4 |
 | [Flatman](https://github.com/red-mutt/flatman) | [#3](https://github.com/red-mutt/flatman/pull/3): Add TUI main menu | 3 | -->
 
@@ -207,7 +208,7 @@ me = Aditya()
 <!-- | [Eigen-bot-In-Python](https://github.com/youngcoder45/Eigen-bot-In-Python) | Python (archived) | 5 | -->
 
 </div>
----
+
 <div align="center">
 
 ## GitHub Analytics
