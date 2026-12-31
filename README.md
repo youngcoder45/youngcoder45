@@ -170,6 +170,7 @@ me = Aditya()
 
 | Project | My Merged PRs | ⭐ Stars |
 |---|---|---:|
+| [Boa](https://github.com/boa-dev/boa) | [#5897](https://github.com/boa-dev/boa/pull/5897): preserve value semantics in logical constant folding | 7800+ |
 | [Whatsie](https://github.com/keshavbhatt/whatsie) | [#408](https://github.com/keshavbhatt/whatsie/pull/408): Normalize TZ and add timezone override | 3,495 |
 | [Luciole](https://github.com/noctalia-dev/luciole) | [#476](https://github.com/noctalia-dev/luciole/pull/476): Recheck symlink targets on drive changes | 2,211 |
 | [Plasma-Panel-Colorizer](https://github.com/luisbocanegra/plasma-panel-colorizer) | [#643](https://github.com/luisbocanegra/plasma-panel-colorizer/pull/643): Avoid unnecessary config writes | 1,312 |
